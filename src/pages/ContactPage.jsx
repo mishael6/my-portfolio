@@ -8,9 +8,9 @@ import {
   FaLinkedin,
   FaMapPin,
   FaPhone,
-  FaPaperPlane,
   FaWhatsapp,
 } from "react-icons/fa";
+import contactIllustration from "../assets/contact-illustration-orange.png";
 import { site } from "../data/site";
 import { useDocumentTitle } from "../hooks/useDocumentTitle";
 import "./ContactPage.css";
@@ -71,13 +71,7 @@ function Contact() {
 
   return (
     <div className="page-shell contact-page" ref={pageRef}>
-      <div className="contact-doodle" aria-hidden="true">
-        <span className="contact-doodle-orbit" />
-        <span className="contact-doodle-node contact-doodle-node--one" />
-        <span className="contact-doodle-node contact-doodle-node--two" />
-        <span className="contact-doodle-plane"><FaPaperPlane /></span>
-        <span className="contact-doodle-spark">✦</span>
-      </div>
+      <img className="contact-illustration" src={contactIllustration} alt="Contact options including phone, email, and location" />
       <header className="contact-heading">
         <div>
           <p className="eyebrow"><span className="contact-heading-dot" /> Contact</p>
