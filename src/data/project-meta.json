@@ -11,6 +11,17 @@
     "shareImage": "classiq.png"
   },
   {
+    "slug": "antwiplus-ecommerce",
+    "title": "AntwiPlus E-commerce",
+    "featured": false,
+    "blurb": "An online shop for discovering and ordering thoughtful finds across everyday essentials, style, technology, home, and travel.",
+    "outcome": "An e-commerce experience bringing products from around the world to customers in Ghana.",
+    "stack": [],
+    "liveUrl": "https://antwiplus-26.vercel.app",
+    "githubUrl": null,
+    "shareImage": "antwiplus.png"
+  },
+  {
     "slug": "la-creamy",
     "title": "LaCreamy",
     "featured": false,
@@ -64,17 +75,6 @@
     "liveUrl": "https://ghjobsearch.free.nf",
     "githubUrl": null,
     "shareImage": "ghjobsearch.png"
-  },
-  {
-    "slug": "ykg-bookshop",
-    "title": "YKG Bookshop",
-    "featured": false,
-    "blurb": "An online shop where customers can browse and order books from YKG Bookshop.",
-    "outcome": "Lets customers browse books from the shop online.",
-    "stack": ["PHP", "MySQL"],
-    "liveUrl": null,
-    "githubUrl": "https://github.com/classic792/Library-management-system",
-    "shareImage": "ykgbookshop.png"
   },
   {
     "slug": "library-management",
