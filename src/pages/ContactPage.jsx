@@ -71,7 +71,6 @@ function Contact() {
 
   return (
     <div className="page-shell contact-page" ref={pageRef}>
-      <img className="contact-illustration" src={contactIllustration} alt="Contact options including phone, email, and location" />
       <header className="contact-heading">
         <div>
           <p className="eyebrow"><span className="contact-heading-dot" /> Contact</p>
@@ -80,6 +79,8 @@ function Contact() {
         </div>
         <div className="contact-heading-note"><span className="contact-note-icon"><FaEnvelope /></span><p>Have a project<br />in mind?</p><a href={`mailto:${site.email}`}>Email me <FaExternalLinkAlt aria-hidden="true" /></a></div>
       </header>
+
+      <img className="contact-illustration" src={contactIllustration} alt="Contact options including phone, email, and location" />
 
       <section className="contact-section">
         <div className="contact-content">
